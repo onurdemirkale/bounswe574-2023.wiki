@@ -1,0 +1,2 @@
+# 1.0 Introduction
+'application name' is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of 'application name' is to create an environment for learning for the sake of learning.
