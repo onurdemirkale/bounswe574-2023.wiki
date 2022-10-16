@@ -5,8 +5,7 @@
 ***
 
 
-# DRAFT
-
+#  -----------DRAFT-----------
 # Functional Requirements
 
 1.	First-time users should be able to create a profile with his/hers email and password.
