@@ -54,6 +54,9 @@
 * A forum post shall display an attachment button for multimedia for content during creation. 
 * A forum post shall display a button to submit forum post during creation. 
 * A forum post shall display an error if the title and content is left empty when clicking the submit button. 
+* The user should be able to upvote or downvote a post.
+* The user should be able to upvote or downvote a comment in the post.
+* The user should be able to reward other users who contribute to his/hers post with badges by clicking the menu button on their comments.
 * A quiz shall display an input for a title during creation. 
 * A quiz shall display an input for the question title during creation. 
 * A quiz shall display an attachment button to attach multimedia during creation. 
@@ -78,7 +81,12 @@
 * A signed in user shall be able to edit their profile by clicking the 'Edit Profile' button located in their own profile.
 * A signed in user shall be able to start a chat with another user by clicking the 'Start a Chat' button located in the other users profile.
 * While a signed in user is editing their profile, they shall tick 'Agree to terms and conditions' checkbox before they can press 'Update' button to update their profile.
-## 3.11 Reports
+* The users should be able to follow other users.
+* The system should display interactions data in the user’s profile page, such as the amount of upvotes received, the amount of downvotes received, the amount of questions answered, the amount of questions asked, the badges received and relevant information about each badge.
+## 3.11 Explore Page
+* The user should be able to see other users' posts through the explore page.
+* The user should be able to see their friend's posts through his/her feeds page.
+## 3.12 Reports
 * A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
 # 4.0 Non-Functional Requirements
