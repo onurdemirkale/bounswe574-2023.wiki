@@ -1,29 +1,88 @@
 # 1.0 Introduction
 'application name' is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of 'application name' is to create an environment for learning for the sake of learning.
-
-
-***
-
-
-#  -----------DRAFT-----------
-# Functional Requirements
-
-1.	First-time users should be able to create a profile with his/hers email and password.
-2.	The system should ask for user credentials or display a “create an account” page, before giving access to the website’s content to the users.
-3.	The system should provide a tabular browser interface so that the user can create questions, videos, blogs and questionnaires in order to share it within the website.
-4.	The user should be able to see other users' posts through the explore page.
-5.	The user should be able to see their friend's posts through his/her feeds page.
-6.	The users should be able to follow other users.
-7.	The user should be able to upvote or downvote a post.
-8.	The user should be able to upvote or downvote a comment in the post.
-9.	The user should be able to reward other users who contribute to his/hers post with badges by clicking the menu button on their comments.
-10.	While creating a post, the user should be able to attach tags that are related to the post.
-11.	While creating a post, the user should be able see the available tags that can be used in the website and choose a tag related to the post.
-12.	While creating a post, the user should be able to attach other users to his/hers post.
-13.	The system should allow users to comment/reply on comments.
-14.	The system should display interactions data in the user’s profile page, such as the amount of upvotes received, the amount of downvotes received, the amount of questions answered, the amount of questions asked, the badges received and relevant information about each badge.
-15.	The user should be able to edit his/her profile through profile settings page.
-16.	The profile settings page should be accessible through a drop-down menu, which will be located at top right side of the screen.
-17.	The user should be able to edit his/her email address, address, name, last name, account credentials, hobbies and interests and profile picture from the profile settings page.
-18.	The user should be able create a custom learning space where they can follow a group of other users and only see relevant information that would be filtered based on the tags of the posts.
-19.	The custom learning spaces should be accessed through the home page.
+# 2.0 Glossary
+* Unsigned User : A user that has not been authenticated.
+* Existing User : A user that has been authenticated.
+* Learning Space : A page that displays content and tools to learn and teach about a specific subject relevant to that learning space.
+* Topics : A forum post or a quiz that can be created inside a learning space.
+* Learning Feed : A feed that displays the recent activity in the learning spaces that the user has subscribed to.
+* Explore Page : A page that lists learning spaces in a sorted manner depending on the interests of the user defined in their profile.
+* Navigation Bar : A bar located on top of the web application that includes search bar, shortcut to explore page, shortcut to learning spaces and a user menu.
+* Search Bar: An input bar that accepts keywords to perform searches for learning spaces and topics.
+* User Menu : A dropdown list that allows redirection to content such as the user profile, chats, settings, help page and a log out button.
+* User Profile : A page that contains information about the user. 
+* Chats: A private discussion between users that occurs on a separate page.
+# 3.0 Functional Requirements
+## 3.1 Sign Up, Sign In
+* An unsigned user shall be able to browse learning spaces. 
+* An unsigned user shall be able to register an account providing a valid e-mail and a password. 
+* An existing user shall be able to login to their account using their defined e-mail and password.
+* An existing user shall be able to reset their password following directions in the login page.
+## 3.2 Search
+* A signed in user shall be able to search for learning spaces by typing in keywords to the search bar. 
+* A signed in user shall be able to search for topics by typing in keywords to the search bar. 
+* When a signed in user performs a search, the search results shall be displayed in a new window.
+## 3.3 Learning Feed
+* A signed in user shall be able to view their learning feed in the home page. 
+* The learning feed shall display recent topics based on the users subscribed learning spaces.
+## 3.4 Explore Page
+* The explore page shall display learning spaces based on the users interests defined in their profile.
+## 3.5 Navigation Bar
+* A signed in user shall be able to view their subscribed learning spaces by clicking the ‘My Learning Spaces’ button. 
+* A signed in user shall be able to view learning spaces matching their interests by clicking the ‘Explore’ button.  
+* A signed in user shall be returned to the home page after clicking on ‘Co-Learn’ icon.
+## 3.6 User Menu
+* A signed in user shall be able to browse the user menu by clicking the three lines on the top right corner. 
+* The user menu shall display a button to navigate to the user profile.
+* The user menu shall display a button to navigate to the chats of the user.
+* The user menu shall display a button to navigate to the settings of the user.
+* The user menu shall display a button to navigate to the help page.
+* The user menu shall display a button to log out.
+## 3.7 Learning Spaces
+* A learning space shall display an overview of the learning space.  
+* A learning space shall display a button to subscribe/unsubscribe to a learning space near its title. 
+* A learning space shall display a prequisites list, demonstrating the learning requirements for the learning space. 
+* A learning space shall display a list of topics created inside the learning space in a sorted order by date. 
+* A learning space shall display a button to create a topic. 
+* A learning space shall display a list of active users that are currently visiting the learning space. 
+* A learning space shall display a button near the active users to start a chat.
+* A learning space shall display a list of related learning spaces, which are determined by the keywords used during the creation of learning spaces.
+## 3.8 Topics
+* When creating a topic, a user shall be able to chose between creating a forum post and creating a topic. 
+* A forum post shall display an input for a title during creation. 
+* A forum post shall display an input for content during creation.  
+* A forum post shall display an attachment button for multimedia for content during creation. 
+* A forum post shall display a button to submit forum post during creation. 
+* A forum post shall display an error if the title and content is left empty when clicking the submit button. 
+* A quiz shall display an input for a title during creation. 
+* A quiz shall display an input for the question title during creation. 
+* A quiz shall display an attachment button to attach multimedia during creation. 
+* A quiz shall display minimum of two inputs for answers during creation. 
+* A quiz shall display a button to add answers during creation. 
+* A quiz shall display a button to add questions during creation. 
+* A quiz shall display a button to publish quiz during creation. 
+* When a publish quiz button is clicked, if there are no two answers for every question, the application shall display an error. 
+* When a publish quiz button is clicked, if there are no titles for every question, the application shall display an error.
+## 3.9 Chats
+* A signed in user shall be able to view incoming messages from the correspondent user in real time.
+* A signed in user shall be able to type an input and send a message to the correspondent user in real time by clicking the send button. 
+## 3.10 User Profiles
+* A signed in user shall be able to view their profile.
+* A signed in user shall be able to view others profile.
+* A user profile shall display the username of the user.
+* A user profile shall display the name of the user if provided by the user.
+* A user profile shall display the surname of the user if provided by the user.
+* A user profile shall display the background of the user if provided by the user.
+* A user profile shall display the interests of the user if provided by the user.
+* A user profile shall display a quick biography of the user if provided by the user.
+* A signed in user shall be able to edit their profile by clicking the 'Edit Profile' button located in their own profile.
+* A signed in user shall be able to start a chat with another user by clicking the 'Start a Chat' button located in the other users profile.
+* While a signed in user is editing their profile, they shall tick 'Agree to terms and conditions' checkbox before they can press 'Update' button to update their profile.
+## 3.11 Reports
+* A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
+* An administrator shall be able to view the reports made by users. 
+# 4.0 Non-Functional Requirements
+* A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
+* The application shall be available to all users regardless of location. 
+* The application shall be available to all users any time. 
+* The user passwords shall be saved in the database in an encrypted manner.
