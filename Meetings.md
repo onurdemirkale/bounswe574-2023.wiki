@@ -45,3 +45,23 @@
 
 
 
+
+
+## Meeting 3 23.10.2022
+
+### Agenda
+
+* Discuss activity streams. 
+* Discuss scenarios and high-level mock-ups. 
+* Discuss the annotation model. 
+* Discuss project initialization and creating modular Django apps. 
+* Discuss the project plan.
+
+
+### Action Items
+
+* Updated the project plan. Implemented a Gantt diagram.
+* Project has been separated into modular Django apps.
+* Obtained mock-ups from SWE573 to build on. Created issues for generating high-level mock-ups and assigned them. The work is in progress.
+* The annotation model has been discussed. The progress is behind schedule.
+* Discussed activity streams. Activity streams will be both implemented in the learning space page and the explore page. The learning space page will feature a detailed overview of the latest activity whereas the explore page will focus showing trending activities and the activity of the users followed.
