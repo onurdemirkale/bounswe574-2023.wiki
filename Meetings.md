@@ -1,4 +1,4 @@
-## Meeting 1 09.10.2022
+## Meeting 1 - 09.10.2022
 
 ### Agenda
 
@@ -29,7 +29,7 @@
 
 
 
-## Meeting 2 16.10.2022
+## Meeting 2 - 16.10.2022
 
 ### Agenda
 
@@ -47,7 +47,7 @@
 
 
 
-## Meeting 3 23.10.2022
+## Meeting 3 - 23.10.2022
 
 ### Agenda
 
