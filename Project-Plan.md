@@ -19,4 +19,7 @@ gantt
     Devise requirements on activity streams : p2, after p1, 3d
     Transform the scenarios into high-level mock-ups: p2, after p1, 9d
     Annotation model: p4, 20-10-2022, 7d
+    
+    section Development
+
 ```
