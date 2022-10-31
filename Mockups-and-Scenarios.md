@@ -24,9 +24,29 @@
 
 ### Browse Explore Page ###
 
-![image](https://user-images.githubusercontent.com/100719207/199052925-fa7e88f6-f663-4c64-b684-f532c1d7235e.png)
+![image](https://user-images.githubusercontent.com/100719207/199055968-5438d4bc-ca24-443d-8797-019f12cba421.png)
 
 ### Browse User Menu ###
+
+![image](https://user-images.githubusercontent.com/100719207/199052925-fa7e88f6-f663-4c64-b684-f532c1d7235e.png)
+
+### Browse Own Profile ###
+
+![image](https://user-images.githubusercontent.com/100719207/199056331-323979c5-1756-4ef7-89ef-c9991c849cc9.png)
+
+### Edit Own Profile ###
+
+![image](https://user-images.githubusercontent.com/100719207/199056912-0f727c65-8ee1-4b50-82d0-ea0e3a509cf0.png)
+
+### Browse Others Profile ###
+
+![image](https://user-images.githubusercontent.com/100719207/199056640-d710dacc-66fb-49d8-9be2-3646a76b186e.png)
+
+![image](https://user-images.githubusercontent.com/100719207/199057231-28c1eb02-c9fe-49af-af81-f4ce0c7cf5fb.png)
+
+
+
+
 
 
 
