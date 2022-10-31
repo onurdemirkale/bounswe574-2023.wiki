@@ -10,18 +10,6 @@
 
 ![image](https://user-images.githubusercontent.com/100719207/199051225-e0fd1f86-4417-4e3f-95f4-cc61122b769c.png)
 
-###  Browse Learning Feed ###
-
-![image](https://user-images.githubusercontent.com/100719207/199051738-7d5491c4-602d-4d67-9bc3-3c3e13271db0.png)
-
-### Browse Subscribed Learning Spaces ###
-
-![image](https://user-images.githubusercontent.com/100719207/199052641-c5cc4745-b9d4-467c-8e2c-90c17e53dee6.png)
-
-### Browse a Learning Space ###
-
-![image](https://user-images.githubusercontent.com/100719207/199051979-7cdcc501-3aa5-43e1-b705-f41cd0ca4a71.png)
-
 ### Browse Explore Page ###
 
 ![image](https://user-images.githubusercontent.com/100719207/199055968-5438d4bc-ca24-443d-8797-019f12cba421.png)
@@ -42,10 +30,23 @@
 
 ![image](https://user-images.githubusercontent.com/100719207/199056640-d710dacc-66fb-49d8-9be2-3646a76b186e.png)
 
-![image](https://user-images.githubusercontent.com/100719207/199057231-28c1eb02-c9fe-49af-af81-f4ce0c7cf5fb.png)
+###  Browse Learning Feed ###
 
+![image](https://user-images.githubusercontent.com/100719207/199051738-7d5491c4-602d-4d67-9bc3-3c3e13271db0.png)
 
+### Browse Subscribed Learning Spaces ###
 
+![image](https://user-images.githubusercontent.com/100719207/199052641-c5cc4745-b9d4-467c-8e2c-90c17e53dee6.png)
+
+### Browse a Learning Space ###
+
+![image](https://user-images.githubusercontent.com/100719207/199051979-7cdcc501-3aa5-43e1-b705-f41cd0ca4a71.png)
+
+### Create a Learning Space ###
+
+![image](https://user-images.githubusercontent.com/100719207/199058927-820a95c0-1ce8-4c46-a673-69b24d68befe.png)
+
+### 
 
 
 
