@@ -14,8 +14,10 @@
 
 Term | Type | Description
 -- | -- | --
-@context | Property | The context that determines the meaning of the JSON as an Annotation.  The Annotation must have 1 or more @context values and http://www.w3.org/ns/anno.jsonld must be one of them. If there is only one value, then it must be provided as a string.
 id | Property | The identity of the Annotation.  An Annotation must have exactly 1 IRI that identifies it.
+createdBy | Relationship | The user model that has created the annotation.
+createdDate | Date | The date the annotation is created in UTC format, adhering to Django standards.
+createdIn | Relationship | The Learning Space model that the annotation was created in.
 type | Relationship | The type of the Annotation.  An Annotation must have 1 or more types, and the Annotation class must be one of them.
 Annotation | Class | The class for Web Annotations.  The Annotation class must be associated with an Annotation using type.
 body | Relationship | The relationship between an Annotation and its Body.  There should be 1 or more body relationships associated with an Annotation but there may be 0.
@@ -26,6 +28,9 @@ target | Relationship | The relationship between an Annotation and its Target. 
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
+  "createdBy": "<user-id>",
+  "createdDate: "2021-06-20T11:40:39.937Z",
+  "createdIn": "<learning-space-id>",
   "type": "Annotation",
   "body": {},
   "target": {}
