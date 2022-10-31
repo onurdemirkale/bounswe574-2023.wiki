@@ -10,7 +10,7 @@
     * The annotation model shall also include the ‘createdDate’ attribute. 
     * The annotation model shall also include the ‘createdIn’ attribute, which is a reference to the Learning Space it has been created inside. 
 
-** The annotation model:
+* The annotation model:
 
 Term | Type | Description
 -- | -- | --
