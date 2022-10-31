@@ -29,7 +29,7 @@ target | Relationship | The relationship between an Annotation and its Target. 
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
   "createdBy": "<user-id>",
-  "createdDate: "2021-06-20T11:40:39.937Z",
+  "createdDate": "2021-06-20T11:40:39.937Z",
   "createdIn": "<learning-space-id>",
   "type": "Annotation",
   "body": {},
@@ -48,7 +48,6 @@ target | Relationship | The relationship between an Annotation and its Target. 
 Term | Type | Description
 -- | -- | --
 id | Property | The IRI that identifies the Body or Target resource.  Bodies or Targets which are External Web Resources must have exactly 1 id with the value of the resource's IRI.
-format | Property | The format of the Web Resource's content.  The Body or Target should have exactly 1 format associated with it, but may have 0 or more. The value of the property should be the media-type of the format, following the [rfc6838] specification.
 language | Property | The language of the Web Resource's content.  The Body or Target should have exactly 1 language associated with it, but may have 0 or more, for example if the language cannot be identified or the resource contains a mix of languages. The value of the property should be a language code following the [bcp47] specification.
 type | Relationship | The type of the Body or Target resource.  The Body or Target may have 1 or more types, and if so, the value should be drawn from the list of classes below, but may come from other vocabularies.
 
@@ -68,12 +67,17 @@ Text | Class | The class for a resource primarily intended to be read.
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno3",
   "type": "Annotation",
+  "createdBy": "<user-id>",
+  "createdDate": "2021-06-20T11:40:39.937Z",
+  "createdIn": "<learning-space-id>",
   "body": {
     "id": "http://example.org/video1",
+    "language": "en",
     "type": "Video"
   },
   "target": {
     "id": "http://example.org/website1",
+    "language": "en",
     "type": "Text"
   }
 }
