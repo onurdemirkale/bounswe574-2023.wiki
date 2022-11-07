@@ -174,6 +174,21 @@ Ex. `<User> <commented> on <Your> post X minutes ago `
   }
 }
 ```
+Ex. `<User> <posted> on <CoLearningSpace> space X minutes ago `
+
+```json
+
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "User updated her note",
+  "type": "Update",
+  "actor": {
+    "type": "Person",
+    "name": request.user.name
+  },
+  "object": "http://example.org/learningspace/1/"
+}
+```
 
 
 
