@@ -83,7 +83,7 @@ Text | Class | The class for a resource primarily intended to be read.
 }
 ```
 
-## Sample Draft for w3c modal for our project
+## Sample Draft of w3c format for our project
 
 Get all CoLearning Spaces (explore_view)
 ```json
