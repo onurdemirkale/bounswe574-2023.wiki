@@ -133,11 +133,14 @@ Get Specific Learning Space (learning_space_view)
 
 User joins a colearning space
 
+Ex. `<User> subscribed to <Channel name> X minutes ago`
+
 ```json
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "User joined a group",
   "type": "Join",
+  "subscriptionDate": "2021-06-20T11:40:39.937Z",
   "actor": {
     "type": "User",
     "name": request.user
@@ -149,4 +152,28 @@ User joins a colearning space
   }
 }
 ```
+
+Commenting on others posts with Activity Stream approach.
+
+Ex. `<User> <commented> on <Your> post X minutes ago `
+
+```json
+
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "User commented on a post",
+  "type": "Create",
+  "createdDate": quiz_question.date_created,
+  "actor": {
+    "type": "Person",
+    "name": request.user
+  },
+  "object": {
+    "type": "Question",
+    "content": quiz_question.question
+  }
+}
+```
+
+
 
