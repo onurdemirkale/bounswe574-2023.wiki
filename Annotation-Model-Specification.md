@@ -6,9 +6,6 @@
 * An annotation typically has a single target, however it may have 1 or more Targets.  
 * An annotation Target is what the Body is about. 
 * The Annotation also has additional descriptive properties. 
-    * The annotation model shall also include the ‘createdBy’ attribute.  
-    * The annotation model shall also include the ‘createdDate’ attribute. 
-    * The annotation model shall also include the ‘createdIn’ attribute, which is a reference to the Learning Space it has been created inside. 
 
 * The annotation model:
 
