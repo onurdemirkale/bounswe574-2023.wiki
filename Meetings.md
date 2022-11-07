@@ -65,3 +65,19 @@
 * Obtained mock-ups from SWE573 to build on. Created issues for generating high-level mock-ups and assigned them. The work is in progress.
 * The annotation model has been discussed. The progress is behind schedule.
 * Discussed activity streams. Activity streams will be both implemented in the learning space page and the explore page. The learning space page will feature a detailed overview of the latest activity whereas the explore page will focus showing trending activities and the activity of the users followed.
+
+
+## Meeting 4 - 31.10.2022
+
+### Agenda
+
+* Discuss annotation examples.
+* Discuss the devised annotation specification model and ask questions about the model during the lecture. Can we deviate from the W3 Annotation Data Model Specification?
+* Discuss deployment.
+
+### Action Items
+
+* The application will be deployed on AWS by Onur. The application will be deployed on an AWS ECS Fargate container and a Postgres database will be created through RDS.
+* Selectors and JsonLD format will be researched. JsonLD is link data. 
+* PyLD will be researched.
+* Activity Streams 2.0 will be researched. We will look for frameworks that implements Activity Streams 2.0.
