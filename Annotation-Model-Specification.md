@@ -139,7 +139,18 @@ Ex. `<User> <posted> on <CoLearningSpace> space X minutes ago `
 Ex. `<User > <solved> your quiz  X minutes ago`
 
 ```json
-//To Do
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "User solved your quiz",
+  "date_created": quiz.date_created
+  "type": "Add",
+  "actor": {
+    "type": "Person",
+    "name": user.name
+  },
+  "object": "http://example.org/colearning_quiz/1"
+}
+
 ```
 
 Get all CoLearning Spaces (explore_view)
