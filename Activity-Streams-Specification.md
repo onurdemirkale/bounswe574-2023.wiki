@@ -1,5 +1,15 @@
 Reference : [Activity Vocabulary](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-question)
 
+***
+
+Activity Stream Annotation Mockups
+
+<img width="478" alt="Screen Shot 2022-11-07 at 20 35 41" src="https://user-images.githubusercontent.com/16313464/200377138-664a983e-403d-4bb6-b9a3-6909eff2870e.png">
+
+
+
+***
+## Examples
 
 User joins a colearning space
 
