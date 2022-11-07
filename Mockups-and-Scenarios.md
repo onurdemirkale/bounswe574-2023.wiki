@@ -33,7 +33,8 @@
 ### Browse Others Profile ###
 
 <!--- ![image](https://user-images.githubusercontent.com/100719207/199056640-d710dacc-66fb-49d8-9be2-3646a76b186e.png) -->
-![swe573-mockup drawio (1)](https://user-images.githubusercontent.com/4789914/200362767-aa19e6b0-58b1-4513-876d-898499d8858b.png)
+![swe573-mockup drawio (1)](https://user-images.githubusercontent.com/4789914/200362963-b8e38ee4-e5e6-4fdf-9872-e3bf7c5f0269.png)
+
 
 
 ###  Browse Learning Feed ###
