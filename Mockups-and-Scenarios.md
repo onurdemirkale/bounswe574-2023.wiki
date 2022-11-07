@@ -23,7 +23,8 @@
 ### Browse Own Profile ###
 
 <!--- ![image](https://user-images.githubusercontent.com/100719207/199056331-323979c5-1756-4ef7-89ef-c9991c849cc9.png) -->
-![swe573-mockup drawio](https://user-images.githubusercontent.com/4789914/200361710-d97510e5-0f6b-4cde-b379-16401d8d7e57.png)
+![swe573-mockup drawio](https://user-images.githubusercontent.com/4789914/200362260-1c2770ec-d700-439c-b5f8-6e62d7be35c7.png)
+
 
 ### Edit Own Profile ###
 
