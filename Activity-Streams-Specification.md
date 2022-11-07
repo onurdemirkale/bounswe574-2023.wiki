@@ -1,3 +1,6 @@
+Reference : [Activity Vocabulary](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-question)
+
+
 User joins a colearning space
 
 Ex. `<User> subscribed to <Channel name> X minutes ago`
