@@ -106,6 +106,18 @@ modified | Property | The time at which the resource was modified, after creatio
 }
 ```
 
+* An annotation shall refer to part of a resource, rather than all of it, as the Target, which is called the Segment.
+
+* A Selector shall used to describe how to determine the Segment from within the Source resource. 
+
+* Selector Model:
+
+Term | Type | Description
+-- | -- | --
+selector | Relationship | The relationship between a Specific Resource and a Selector. There may be 0 or more selector relationships associated with a Specific Resource. Multiple Selectors should select the same content, however some Selectors will not have the same precision as others. Consuming user agents must pick one of the described segments, if they are different.
+
+TODO: A selector has not been decided yet. Refer to [issue #13](https://github.com/cemkurtoglu/bounswe574-2023/issues/13). 
+
 ## Sample Draft of w3c format for our project
 
 
