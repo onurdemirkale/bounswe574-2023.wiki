@@ -22,9 +22,6 @@ target | Relationship | The relationship between an Annotation and its Target. 
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
-  "createdBy": "<user-id>",
-  "createdDate": "2021-06-20T11:40:39.937Z",
-  "createdIn": "<learning-space-id>",
   "type": "Annotation",
   "body": {},
   "target": {}
