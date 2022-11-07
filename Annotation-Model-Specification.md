@@ -181,5 +181,9 @@ Ex. `<User> <posted> on <CoLearningSpace> space X minutes ago `
 }
 ```
 
+Ex. `<User > <solved> your quiz  X minutes ago`
 
+```json
+//To Do
+```
 
