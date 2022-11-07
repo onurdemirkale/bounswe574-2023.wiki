@@ -131,3 +131,22 @@ Get Specific Learning Space (learning_space_view)
 }
 ```
 
+User joins a colearning space
+
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "User joined a group",
+  "type": "Join",
+  "actor": {
+    "type": "User",
+    "name": request.user
+  },
+  "object": {
+    "type": "CoLearning Space",
+    "name": learningSpace.name,
+    "id": learningSpace.id
+  }
+}
+```
+
