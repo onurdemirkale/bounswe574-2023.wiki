@@ -71,7 +71,7 @@ Text | Class | The class for a resource primarily intended to be read.
 }
 ```
 
-* The person, machine or organization that creates the annotation must be given a credit. 
+* The person, machine or organization that creates the annotation must be given a credit. This is done through the Lifecycle Model specified in the Web Annotation Data Model.
 
 * Lifecycle Model:
 
