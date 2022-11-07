@@ -74,6 +74,16 @@ Text | Class | The class for a resource primarily intended to be read.
 }
 ```
 
+* The person, machine or organization that creates the annotation must be given a credit. 
+
+* Lifecycle Model:
+
+Term | Type | Description
+-- | -- | --
+creator | Relationship | The agent responsible for creating the resource. This may be either a human, an organization or a software agent. There should be exactly 1 creator relationship for Annotation and Body, but may be 0 or more than 1, as the resource's creator may wish to remain anonymous, or multiple agents may have worked together on it. The relationships may be associated with other resources.
+created | Property | The time at which the resource was created. There should be exactly 1 created property for Annotation and Body, and must notbe more than 1. The property may be associated with other resources. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
+generated | Property | The time at which the Annotation serialization was generated. There may be exactly 1 generated property per Annotation, and must not be more than 1. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
+modified | Property | The time at which the resource was modified, after creation. There may be exactly 1 modified property for Annotation and Body, and must not be more than 1. The property may be associated with other resources. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
 ## Sample Draft of w3c format for our project
 
 
