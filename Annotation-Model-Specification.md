@@ -58,9 +58,6 @@ Text | Class | The class for a resource primarily intended to be read.
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno3",
   "type": "Annotation",
-  "createdBy": "<user-id>",
-  "createdDate": "2021-06-20T11:40:39.937Z",
-  "createdIn": "<learning-space-id>",
   "body": {
     "id": "http://example.org/video1",
     "language": "en",
@@ -84,6 +81,31 @@ creator | Relationship | The agent responsible for creating the resource. This m
 created | Property | The time at which the resource was created. There should be exactly 1 created property for Annotation and Body, and must notbe more than 1. The property may be associated with other resources. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
 generated | Property | The time at which the Annotation serialization was generated. There may be exactly 1 generated property per Annotation, and must not be more than 1. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
 modified | Property | The time at which the resource was modified, after creation. There may be exactly 1 modified property for Annotation and Body, and must not be more than 1. The property may be associated with other resources. The datetime must be a xsd:dateTime with the UTC timezone expressed as "Z".
+
+* EXAMPLE: Type model with the Lifecycle Model implemented:
+
+```json
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno3",
+  "type": "Annotation",
+  "creator": "http://example.org/user1",
+  "created": "2015-01-28T12:00:00Z",
+  "modified": "2015-01-29T09:00:00Z",
+  "generated": "2015-02-04T12:00:00Z",
+  "body": {
+    "id": "http://example.org/video1",
+    "language": "en",
+    "type": "Video"
+  },
+  "target": {
+    "id": "http://example.org/website1",
+    "language": "en",
+    "type": "Text"
+  }
+}
+```
+
 ## Sample Draft of w3c format for our project
 
 
