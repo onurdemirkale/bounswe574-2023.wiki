@@ -1,5 +1,5 @@
 # 1.0 Introduction
-'application name' is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of 'application name' is to create an environment for learning for the sake of learning.
+Co-Learn is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of 'application name' is to create an environment for learning for the sake of learning.
 # 2.0 Glossary
 * Unsigned User : A user that has not been authenticated.
 * Existing User : A user that has been authenticated.
@@ -89,6 +89,9 @@
 ## 3.12 Reports
 * A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
+## 3.13 Annotation Model
+* The Co-Learn web application shall implement an annotation repository that adheres to W3 Web Annotation Data Model.
+## 3.14 Activity Streams
 # 4.0 Non-Functional Requirements
 * A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
 * The application shall be available to all users regardless of location. 
