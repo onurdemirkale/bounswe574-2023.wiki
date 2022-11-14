@@ -156,13 +156,34 @@ Media	http://www.w3.org/TR/media-frags/	[[media-frags](https://www.w3.org/TR/ann
 SVG	http://www.w3.org/TR/SVG/	[[SVG11](https://www.w3.org/TR/annotation-model/#bib-SVG11)] Example: svgView(viewBox(50,50,640,480))
 EPUB3	http://www.idpf.org/epub/linking/cfi/epub-cfi.html	[[cfi](https://www.w3.org/TR/annotation-model/#bib-cfi)] Example: epubcfi(/6/4[chap01ref]!/4[body01]/10[para05]/3:10)
 
+* EXAMPLE: The Annotation Model with fragment selector implemented
+
+```json
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno3",
+  "type": "Annotation",
+  "creator": "http://example.org/user1",
+  "created": "2015-01-28T12:00:00Z",
+  "modified": "2015-01-29T09:00:00Z",
+  "generated": "2015-02-04T12:00:00Z",
+  "body": {
+    "id": "http://example.org/video1",
+    "language": "en",
+    "type": "Video"
+  },
+  "target": {
+    "id": "http://example.org/website1",
+    "language": "en",
+    "type": "Text",
     "selector": {
       "type": "FragmentSelector",
       "conformsTo": "http://www.w3.org/TR/media-frags/",
       "value": "t=30,60"
     }
-
-EXAMPLE:
+  }
+}
+```
 
 
 TODO: A selector has not been decided yet. Refer to [issue #13](https://github.com/cemkurtoglu/bounswe574-2023/issues/13). 
