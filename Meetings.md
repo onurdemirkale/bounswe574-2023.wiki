@@ -81,3 +81,16 @@
 * Selectors and JsonLD format will be researched. JsonLD is link data. 
 * PyLD will be researched.
 * Activity Streams 2.0 will be researched. We will look for frameworks that implements Activity Streams 2.0.
+
+## Meeting 5 - 7.11.2022
+
+### Agenda
+
+* Discuss the framework to be used for annotation model.
+* Discuss the devised annotation specification model. Which selector should be used?
+
+### Action Items
+
+* Fragment selector will be used as the selector. Annotation model specification will be updated.
+* Requirements on annotation model will be devised.
+* Annotation server will be implemented using the Node.js framework. MongoDB database will be used.
