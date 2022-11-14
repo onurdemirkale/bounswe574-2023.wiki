@@ -116,4 +116,53 @@ Term | Type | Description
 -- | -- | --
 selector | Relationship | The relationship between a Specific Resource and a Selector. There may be 0 or more selector relationships associated with a Specific Resource. Multiple Selectors should select the same content, however some Selectors will not have the same precision as others. Consuming user agents must pick one of the described segments, if they are different.
 
+* Fragment selector is a well understood mechanism for selecting a Segment which uses the fragment part of an IRI defined by the representation's media type. This allows existing and future fragment specifications to be used with Specific Resources in a consistent way. 
+
+* A selector shall refer to the specification that defines it to define the fragment type.
+
+* Fragment Selector Model:
+
+Term | Type | Description
+-- | -- | --
+type | Relationship | The class of the Selector.FragmentSelectors must have exactly 1 type and the value must be FragmentSelector.
+FragmentSelector | Class | A resource which describes the Segment through the use of the fragment component of an IRI.
+value | Property | The contents of the fragment component of an IRI that describes the Segment.The FragmentSelector must have exactly 1 value property.
+conformsTo | Relationship | The relationship between the FragmentSelector and the specification that defines the syntax of the IRI fragment in the value property. The Fragment Selector should have exactly 1 conformsTo link to the specification that defines the syntax of the fragment and must not have more than 1.
+
+* It is recommended to use FragmentSelector as a consistent method compatible with other means of describing SpecificResources, rather than using the IRI with a fragment directly. 
+
+* The following IRIs are some of the specifications that define the semantics of fragments:
+
+Name | Fragment Specification | Description
+-- | -- | --
+HTML | http://tools.ietf.org/rfc/rfc3236 | [rfc3236] Example: namedSection
+PDF | http://tools.ietf.org/rfc/rfc3778 | [rfc3778] Example: page=10&viewrect=50,50,640,480
+Plain Text | http://tools.ietf.org/rfc/rfc5147 | [rfc5147] Example: char=0,10
+XML | http://tools.ietf.org/rfc/rfc3023 | [rfc3023] Example: xpointer(/a/b/c)
+RDF/XML | http://tools.ietf.org/rfc/rfc3870 | [rfc3870] Example: namedResource
+CSV | http://tools.ietf.org/rfc/rfc7111 | [rfc7111] Example: row=5-7
+Media | http://www.w3.org/TR/media-frags/ | [media-frags] Example: xywh=50,50,640,480
+SVG | http://www.w3.org/TR/SVG/ | [SVG11] Example: svgView(viewBox(50,50,640,480))
+EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epubcfi(/6/4[chap01ref]!/4[body01]/10[para05]/3:10)
+
+Name	Fragment Specification	Description
+HTML	http://tools.ietf.org/rfc/rfc3236	[[rfc3236](https://www.w3.org/TR/annotation-model/#bib-rfc3236)] Example: namedSection
+PDF	http://tools.ietf.org/rfc/rfc3778	[[rfc3778](https://www.w3.org/TR/annotation-model/#bib-rfc3778)] Example: page=10&viewrect=50,50,640,480
+Plain Text	http://tools.ietf.org/rfc/rfc5147	[[rfc5147](https://www.w3.org/TR/annotation-model/#bib-rfc5147)] Example: char=0,10
+XML	http://tools.ietf.org/rfc/rfc3023	[[rfc3023](https://www.w3.org/TR/annotation-model/#bib-rfc3023)] Example: xpointer(/a/b/c)
+RDF/XML	http://tools.ietf.org/rfc/rfc3870	[[rfc3870](https://www.w3.org/TR/annotation-model/#bib-rfc3870)] Example: namedResource
+CSV	http://tools.ietf.org/rfc/rfc7111	[[rfc7111](https://www.w3.org/TR/annotation-model/#bib-rfc7111)] Example: row=5-7
+Media	http://www.w3.org/TR/media-frags/	[[media-frags](https://www.w3.org/TR/annotation-model/#bib-media-frags)] Example: xywh=50,50,640,480
+SVG	http://www.w3.org/TR/SVG/	[[SVG11](https://www.w3.org/TR/annotation-model/#bib-SVG11)] Example: svgView(viewBox(50,50,640,480))
+EPUB3	http://www.idpf.org/epub/linking/cfi/epub-cfi.html	[[cfi](https://www.w3.org/TR/annotation-model/#bib-cfi)] Example: epubcfi(/6/4[chap01ref]!/4[body01]/10[para05]/3:10)
+
+    "selector": {
+      "type": "FragmentSelector",
+      "conformsTo": "http://www.w3.org/TR/media-frags/",
+      "value": "t=30,60"
+    }
+
+EXAMPLE:
+
+
 TODO: A selector has not been decided yet. Refer to [issue #13](https://github.com/cemkurtoglu/bounswe574-2023/issues/13). 
