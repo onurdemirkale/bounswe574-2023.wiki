@@ -91,6 +91,24 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * An administrator shall be able to view the reports made by users. 
 ## 3.13 Annotation Model
 * The Co-Learn web application shall implement an annotation repository that adheres to W3 Web Annotation Data Model.
+* An registered user can create their annotation public or private
+* An registered user can edit annotation after created
+* An registered user can annotate text on specific areas of html webpage
+* An registered user can annotate any image in Learning space with selecting the origin of rectangular shape
+* An registered user can adjust the width and length of annotation manner
+* An registered user can annotate texts by highlighting the desired parts
+* An registered user can only edit or delete their own annotation
+* An administration can delete or edit all annotation if they are not appropriate for content
+* All users can view the all annotation that are public
+* All users can view the number of public annotations
+* All users can search for specific keywords
+* An registered user can report a annotation
+* An registered user can rate the other annotations
+* Not registered user can only view the public annotations
+* An registered user can access all their annotations in profile page
+* New annotation for registered learning space will be shown on the activity stream 
+* An registered user can comment on any public annotations
+* An registered user can have notification if their connections create an annotation
 ## 3.14 Activity Streams
 # 4.0 Non-Functional Requirements
 * A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
