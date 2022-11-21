@@ -94,3 +94,25 @@
 * Fragment selector will be used as the selector. Annotation model specification will be updated.
 * Requirements on annotation model will be devised.
 * Annotation server will be implemented using the Node.js framework. MongoDB database will be used.
+
+## Meeting 6 - 14.11.2022
+
+### Agenda
+
+* Discuss branch management strategy.
+* Discuss automated tests and formatting.
+
+### Action Items
+
+* Trunk-based development will be used as branch management strategy.
+* GitHub actions will be used to generate workflows.
+* A workflow will be generated to run automated tests on pull requests.
+* A workflow will be generated to run automated formatting on pull requests.
+
+## Meeting 7 - 21.11.2022
+
+### Agenda
+
+* Discuss how the annotations will be generated on the client side. Will the user fill out a form? Will the user use a rich text editor?
+
+### Action Items
