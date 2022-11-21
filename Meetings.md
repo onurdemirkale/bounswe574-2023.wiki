@@ -101,6 +101,7 @@
 
 * Discuss branch management strategy.
 * Discuss automated tests and formatting.
+* Assign issues.
 
 ### Action Items
 
@@ -108,6 +109,11 @@
 * GitHub actions will be used to generate workflows.
 * A workflow will be generated to run automated tests on pull requests.
 * A workflow will be generated to run automated formatting on pull requests.
+* Hammad will take responsibility for the annotation server.
+* Serdar will take responsibility for the quizzes functionality.
+* Anıl will take responsibility for the chat functionality.
+* Onur will take responsibility for setting up automated workflows through GitHub actions.
+* Onur and Cem will work on implementing the annotation model on the server side and will discuss how it will be implemented for the client side.
 
 ## Meeting 7 - 21.11.2022
 
