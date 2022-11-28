@@ -122,3 +122,7 @@
 * Discuss how the annotations will be generated on the client side. Will the user fill out a form? Will the user use a rich text editor?
 
 ### Action Items
+
+* The annotations will be generated using forms on the client side. The forms will be navigated using drop downs to create annotations with varying types.
+
+## Meeting 8 - 28.11.2022
