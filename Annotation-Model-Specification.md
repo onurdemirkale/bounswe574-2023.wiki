@@ -106,6 +106,19 @@ modified | Property | The time at which the resource was modified, after creatio
 }
 ```
 
+* The Body's text can be included as part of the Annotation to avoid having to interact with multiple systems. 
+
+* Example Use Case: Onur writes a comment about a specific Craft Beer and wants to display it with his comment embedded. He creates an annotation using the client with his comment embedded within it, and adds that is in English and formatted using HTML.
+
+* Embedded Textual Body:
+
+Term | Type | Description
+-- | -- | --
+id | Property | The IRI that identifies the Textual Body. The Body may have exactly 1 IRI that identifies it.
+type | Relationship | The type of the Textual Body resource. The Body should have the TextualBody class, and may have other classes.
+TextualBody | Class | A class assigned to the Body for embedding textual resources within the Annotation. The Body should have the TextualBody class.
+value | Property | The character sequence of the content of the Textual Body.There must be exactly 1 value property associated with the TextualBody.
+
 * An annotation shall refer to part of a resource, rather than all of it, as the Target, which is called the Segment.
 
 * A Selector shall used to describe how to determine the Segment from within the Source resource. 
@@ -160,6 +173,36 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
     "id": "http://example.org/video1",
     "language": "en",
     "type": "Video"
+  },
+  "target": {
+    "id": "http://example.org/website1",
+    "language": "en",
+    "type": "Text",
+    "selector": {
+      "type": "FragmentSelector",
+      "conformsTo": "http://www.w3.org/TR/media-frags/",
+      "value": "t=30,60"
+    }
+  }
+}
+```
+
+* EXAMPLE: The Annotation Model with an Embedded Textual Body
+
+```json
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno3",
+  "type": "Annotation",
+  "creator": "http://example.org/user1",
+  "created": "2015-01-28T12:00:00Z",
+  "modified": "2015-01-29T09:00:00Z",
+  "generated": "2015-02-04T12:00:00Z",
+  "body": {
+    "type" : "TextualBody",
+    "value" : "<p>Supreme executive derives from a mandate from the masses.</p>",
+    "format" : "text/html",
+    "language" : "en"
   },
   "target": {
     "id": "http://example.org/website1",
