@@ -228,4 +228,10 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
 
 # Annotation Sequence Diagram
 
-[![](https://mermaid.ink/img/eyJjb2RlIjoic2VxdWVuY2VEaWFncmFtXG4gICAgVmlldy0-PitUZW1wbGF0ZTogUmVuZGVyIEhUTUxcbiAgICBUZW1wbGF0ZS0tPj4tVmlldzogU3VibWl0IEFubm90YXRpb24gRm9ybVxuICAgIFZpZXctPj4rVmlldzogVmFsaWRhdGUgQW5ub3RhdGlvbiBNb2RlbFxuICAgIFZpZXctPj4rQW5ub3RhdGlvbiBTZXJ2ZXI6IFBvc3QgQW5ub3RhdGlvbiB1c2luZyBSZXF1ZXN0IExpYnJhcnkiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)](https://mermaid-js.github.io/docs/mermaid-live-editor-beta/#/edit/eyJjb2RlIjoic2VxdWVuY2VEaWFncmFtXG4gICAgVmlldy0-PitUZW1wbGF0ZTogUmVuZGVyIEhUTUxcbiAgICBUZW1wbGF0ZS0tPj4tVmlldzogU3VibWl0IEFubm90YXRpb24gRm9ybVxuICAgIFZpZXctPj4rVmlldzogVmFsaWRhdGUgQW5ub3RhdGlvbiBNb2RlbFxuICAgIFZpZXctPj4rQW5ub3RhdGlvbiBTZXJ2ZXI6IFBvc3QgQW5ub3RhdGlvbiB1c2luZyBSZXF1ZXN0IExpYnJhcnkiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)
+```mermaid
+sequenceDiagram
+    View->>+Template: Render HTML
+    Template-->>-View: Submit Annotation Form
+    View->>+View: Validate Annotation Model
+    View->>+Annotation Server: Post Annotation using Request Library
+```
