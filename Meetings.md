@@ -134,3 +134,11 @@
 ### Action Items
 
 * Decided to prototype an XPath function using JavaScript. If the XPath of an element can be printed out, the XPath Selector can be used for the Annotation Model. 
+
+## Meeting 9 - 12.12.2022
+
+### Agenda
+
+* 
+
+### Action Items
