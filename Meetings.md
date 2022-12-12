@@ -125,4 +125,12 @@
 
 * The annotations will be generated using forms on the client side. The forms will be navigated using drop downs to create annotations with varying types.
 
-## Meeting 8 - 28.11.2022
+## Meeting 8 - 5.12.2022
+
+### Agenda 
+
+* Discuss how the annotations will be generated on the client side. The forms option is not valid. Cem used a toggle to enable a selector. 
+
+### Action Items
+
+* Decided to prototype an XPath function using JavaScript. If the XPath of an element can be printed out, the XPath Selector can be used for the Annotation Model. 
