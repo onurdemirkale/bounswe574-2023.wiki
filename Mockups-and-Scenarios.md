@@ -85,22 +85,6 @@
 
 ![image](https://user-images.githubusercontent.com/100719207/199060196-db417f4a-18a3-46cb-94a8-b210d6e17d5b.png)
 
-
-## Scenarios ##
-
-### Scenario 1 ###
-
-**Co-learning Persona 1**<br />
-**Name:** Barry Allen<br />
-**Age:** 24<br />
-**Profession:** Software Engineer<br />
-**Personal Interest:** Boating, Chess, languages<br />
-
-**Scenario**
-
-Barry is a software engineer at Palmer tech. He goes to work in the morning, and comes back home in the evening. After that he sometimes hangs out with his friends who are from his university/work and also mostly engineers but do not share the same interest.
-Barry, since his childhood, has developed interest in boating, chess and learning new languages. So far, he can speak English, French, Spanish, and now trying to learn Chinese on his own. It has been a bit of a challenge to keep his personal interest alive since there is no one around him with who he can share his knowledge or learn from. Hence, Barry needs to find a platform or an app where he can not just learn more about his personal interest, but also find like-minded people and become friends with them. This will help him learn faster and also keep his personal interest alive. The platform should be highly interactive. It should show who is part of the same interest group, who has been most active, and who has most points in terms of contributions (content, discussion, etc.).
-
 ### Browser Unsigned ### 
 
 ![image](https://user-images.githubusercontent.com/100719207/199050558-667270da-da39-4ac4-bfc5-b113f4644afa.png)
@@ -133,6 +117,20 @@ Barry, since his childhood, has developed interest in boating, chess and learnin
 
 ![image](https://user-images.githubusercontent.com/100719207/199064278-aa97122a-b2bd-4c6c-a078-051293cdce7b.png)
 
+## Scenarios ##
+
+### Scenario 1 ###
+
+**Co-learning Persona 1**<br />
+**Name:** Barry Allen<br />
+**Age:** 24<br />
+**Profession:** Software Engineer<br />
+**Personal Interest:** Boating, Chess, languages<br />
+
+**Scenario**
+
+Barry is a software engineer at Palmer tech. He goes to work in the morning, and comes back home in the evening. After that he sometimes hangs out with his friends who are from his university/work and also mostly engineers but do not share the same interest.
+Barry, since his childhood, has developed interest in boating, chess and learning new languages. So far, he can speak English, French, Spanish, and now trying to learn Chinese on his own. It has been a bit of a challenge to keep his personal interest alive since there is no one around him with who he can share his knowledge or learn from. Hence, Barry needs to find a platform or an app where he can not just learn more about his personal interest, but also find like-minded people and become friends with them. This will help him learn faster and also keep his personal interest alive. The platform should be highly interactive. It should show who is part of the same interest group, who has been most active, and who has most points in terms of contributions (content, discussion, etc.).
 
 ### Scenario 2 ###
 
