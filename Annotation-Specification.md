@@ -230,8 +230,8 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
 
 ```
 sequenceDiagram
-    View->>+Template: Render HTML
-    Template-->>-View: Submit Annotation Form
-    View->>+View: Validate Annotation Model
-    View->>+Annotation Server: Post Annotation using Request Library
+View->>+Template: Render HTML
+Template-->>-View: Submit Annotation Form
+View->>+View: Validate Annotation Model
+View->>+Annotation Server: Post Annotation using Request Library
 ```
