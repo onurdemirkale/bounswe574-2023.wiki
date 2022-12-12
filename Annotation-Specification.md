@@ -1,4 +1,4 @@
-### Annotation Model Specification 
+# Annotation Model Specification 
 * Example Use Case: Onur has created a question inside a Learning Space that makes a comment about a particular web page. The client creates an Annotation with the post as the body resource, and the web page as the target resource. 
 
 * An annotation is a Web Resource. 
@@ -218,8 +218,20 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
 }
 ```
 
-### Annotation Mockups 
+# Annotation Mockups 
 
-## Test
+## Annotations Toggle
+<img width="490" alt="image" src="https://user-images.githubusercontent.com/77227440/207089351-cd0c5f12-2d02-401d-b05a-2412f665f170.png">
 
-### Annotation Sequence Diagram
+## Annotate an Image Target using Textual Body
+<img width="489" alt="image" src="https://user-images.githubusercontent.com/77227440/207089493-ed7e3887-4cf7-45e2-866a-dc756df20bc6.png">
+
+# Annotation Sequence Diagram
+
+```
+sequenceDiagram
+    View->>+Template: Render HTML
+    Template-->>-View: Submit Annotation Form
+    View->>+View: Validate Annotation Model
+    View->>+Annotation Server: Post Annotation using Request Library
+```
