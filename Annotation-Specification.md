@@ -206,7 +206,7 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
     "language" : "en"
   },
   "target": {
-    "source: "http://example.org/website1",
+    "source": "http://example.org/website1",
     "language": "en",
     "type": "Text",
     "selector": {
