@@ -188,7 +188,7 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
 }
 ```
 
-* EXAMPLE: The Annotation Model with an Embedded Textual Body
+* EXAMPLE: The Annotation Model with an Embedded Textual Body and Fragment Selector
 
 ```json
 {
@@ -206,13 +206,42 @@ EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epu
     "language" : "en"
   },
   "target": {
-    "id": "http://example.org/website1",
+    "source: "http://example.org/website1",
     "language": "en",
     "type": "Text",
     "selector": {
       "type": "FragmentSelector",
       "conformsTo": "http://www.w3.org/TR/media-frags/",
       "value": "t=30,60"
+    }
+  }
+}
+```
+
+* EXAMPLE: The Annotation Model with an Embedded Textual Body and XPath Selector
+
+```json
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno3",
+  "type": "Annotation",
+  "creator": "http://example.org/user1",
+  "created": "2015-01-28T12:00:00Z",
+  "modified": "2015-01-29T09:00:00Z",
+  "generated": "2015-02-04T12:00:00Z",
+  "body": {
+    "type" : "TextualBody",
+    "value" : "<p>Supreme executive derives from a mandate from the masses.</p>",
+    "format" : "text/html",
+    "language" : "en"
+  },
+  "target": {
+    "source": "http://example.org/website1",
+    "language": "en",
+    "type": "Text",
+    "selector": {
+      "type": "XPathSelector",
+      "value": "/html/body/p[2]/table/tr[2]/td[3]/span"
     }
   }
 }
