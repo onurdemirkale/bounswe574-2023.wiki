@@ -89,26 +89,19 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 ## 3.12 Reports
 * A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
-## 3.13 Annotation Model
+## 3.13 Annotation
 * The Co-Learn web application shall implement an annotation repository that adheres to W3 Web Annotation Data Model.
-* An registered user can create their annotation public or private
-* An registered user can edit annotation after created
-* An registered user can annotate text on specific areas of html webpage
-* An registered user can annotate any image in Learning space with selecting the origin of rectangular shape
-* An registered user can adjust the width and length of annotation manner
-* An registered user can annotate texts by highlighting the desired parts
-* An registered user can only edit or delete their own annotation
-* An administration can delete or edit all annotation if they are not appropriate for content
-* All users can view the all annotation that are public
-* All users can view the number of public annotations
-* All users can search for specific keywords
-* An registered user can report a annotation
-* An registered user can rate the other annotations
-* Not registered user can only view the public annotations
-* An registered user can access all their annotations in profile page
-* New annotation for registered learning space will be shown on the activity stream 
-* An registered user can comment on any public annotations
-* An registered user can have notification if their connections create an annotation
+* The navigation bar shall display an annotation button to toggle an annotation form.
+* The annotation form shall display an input field for the textual value of the annotation.
+* The annotation form shall display a target type field that is updated when an element on the page is clicked.
+* The annotation form shall obtain the value of the selected element.
+* The annotation target value shall either be an image or a text.
+* The annotation form shall send a request to the annotation server when the 'annotate' button is clicked.
+* A registered user shall be able to annotate text by highlighting a text value on the page.
+* A registered user shall be able to annotate an image by clicking on the image.
+* Users shall be able to query the annotation server for a specific annotation by its user ID.
+* Users shall be able to query the annotation server for a specific annotation by its date created.
+* Users shall be able to query the annotation server for a specific annotation by its type.
 ## 3.14 Activity Streams
 # 4.0 Non-Functional Requirements
 * A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
