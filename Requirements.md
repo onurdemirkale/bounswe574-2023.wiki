@@ -1,13 +1,13 @@
 # 1.0 Introduction
-Co-Learn is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of 'application name' is to create an environment for learning for the sake of learning.
+Co-Learn is a platform for people who get a thrill from learning and love to share a knowledge. The purpose of this application is to create an environment for learning for the sake of learning.
 # 2.0 Glossary
 * Unsigned User : A user that has not been authenticated.
 * Existing User : A user that has been authenticated.
 * Learning Space : A page that displays content and tools to learn and teach about a specific subject relevant to that learning space.
 * Topics : A forum post or a quiz that can be created inside a learning space.
 * Learning Feed : A feed that displays the recent activity in the learning spaces that the user has subscribed to.
-* Explore Page : A page that lists learning spaces in a sorted manner depending on the interests of the user defined in their profile.
-* Navigation Bar : A bar located on top of the web application that includes search bar, shortcut to explore page, shortcut to learning spaces and a user menu.
+* Explore Page : A page that lists learning spaces in a sorted manner depending on the interests of the user-defined in their profile.
+* Navigation Bar : A bar located on top of the web application that includes a search bar, a shortcut to explore the page, a shortcut to learning spaces, and a user menu.
 * Search Bar: An input bar that accepts keywords to perform searches for learning spaces and topics.
 * User Menu : A dropdown list that allows redirection to content such as the user profile, chats, settings, help page and a log out button.
 * User Profile : A page that contains information about the user. 
@@ -15,8 +15,8 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 # 3.0 Functional Requirements
 ## 3.1 Sign Up, Sign In
 * An unsigned user shall be able to browse learning spaces. 
-* An unsigned user shall be able to register an account providing a valid e-mail and a password. 
-* An existing user shall be able to login to their account using their defined e-mail and password.
+* An unsigned user shall be able to register an account by providing a valid e-mail and a password. 
+* An existing user shall be able to log in to their account using their defined e-mail and password.
 * An existing user shall be able to reset their password following directions in the login page.
 ## 3.2 Search
 * A signed in user shall be able to search for learning spaces by typing in keywords to the search bar. 
@@ -41,19 +41,19 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 ## 3.7 Learning Spaces
 * A learning space shall display an overview of the learning space.  
 * A learning space shall display a button to subscribe/unsubscribe to a learning space near its title. 
-* A learning space shall display a prequisites list, demonstrating the learning requirements for the learning space. 
+* A learning space shall display a prerequisites list, demonstrating the learning requirements for the learning space. 
 * A learning space shall display a list of topics created inside the learning space in a sorted order by date. 
 * A learning space shall display a button to create a topic. 
 * A learning space shall display a list of active users that are currently visiting the learning space. 
 * A learning space shall display a button near the active users to start a chat.
 * A learning space shall display a list of related learning spaces, which are determined by the keywords used during the creation of learning spaces.
 ## 3.8 Topics
-* When creating a topic, a user shall be able to chose between creating a forum post and creating a topic. 
-* A forum post shall display an input for a title during creation. 
-* A forum post shall display an input for content during creation.  
-* A forum post shall display an attachment button for multimedia for content during creation. 
-* A forum post shall display a button to submit forum post during creation. 
-* A forum post shall display an error if the title and content is left empty when clicking the submit button. 
+* When creating a topic, a user shall be able to choose between creating a forum post and creating a topic. 
+* A forum post shall display input for a title during creation. 
+* A forum post shall display input for content during creation.  
+* A forum post shall display an attachment button for multimedia content during creation. 
+* A forum post shall display a button to submit a forum post during creation. 
+* A forum post shall display an error if the title and content are left empty when clicking the submit button. 
 * The user should be able to upvote or downvote a post.
 * The user should be able to upvote or downvote a comment in the post.
 * The user should be able to reward other users who contribute to his/hers post with badges by clicking the menu button on their comments.
@@ -71,7 +71,7 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * A signed in user shall be able to type an input and send a message to the correspondent user in real time by clicking the send button. 
 ## 3.10 User Profiles
 * A signed in user shall be able to view their profile.
-* A signed in user shall be able to view others profile.
+* A signed in user shall be able to view others' profile.
 * A user profile shall display the username of the user.
 * A user profile shall display the name of the user if provided by the user.
 * A user profile shall display the surname of the user if provided by the user.
