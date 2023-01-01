@@ -102,7 +102,6 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * Users shall be able to query the annotation server for a specific annotation by its user ID.
 * Users shall be able to query the annotation server for a specific annotation by its date created.
 * Users shall be able to query the annotation server for a specific annotation by its type.
-## 3.14 Activity Streams
 # 4.0 Non-Functional Requirements
 * A person who signs up for the first time and has spent an hour browsing the learning spaces shall be able to perform standard leaning space operations. 
 * The application shall be available to all users regardless of location. 
