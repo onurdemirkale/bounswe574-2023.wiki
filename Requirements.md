@@ -83,9 +83,9 @@ Co-Learn is a platform for people who get a thrill from learning and love to sha
 * While a signed in user is editing their profile, they shall tick 'Agree to terms and conditions' checkbox before they can press 'Update' button to update their profile.
 * The users should be able to follow other users.
 * The system should display interactions data in the user’s profile page, such as the amount of upvotes received, the amount of downvotes received, the amount of questions answered, the amount of questions asked, the badges received and relevant information about each badge.
-## 3.11 Explore Page
-* The user should be able to see other users' posts through the explore page.
-* The user should be able to see their friend's posts through his/her feeds page.
+## 3.11 Activity Stream
+* The user should be able to see other users' posts through the latest activities in a learning space.
+* Last four activities in learning space shall be displayed under “Learner Activities” section
 ## 3.12 Reports
 * A user shall be able to report the contents of a topic post if they find it offensive or off-topic. 
 * An administrator shall be able to view the reports made by users. 
