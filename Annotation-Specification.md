@@ -140,6 +140,35 @@ type | Relationship | The class of the Selector.XPath Selectors must have exac
 XPathSelector | Class | The type of the XPath Selector resource. XPath Selectors must have this class associated with them.
 value | Property | The xpath to the selected segment. There must be exactly 1 value associated with an XPath Selector.
 
+* EXAMPLE: Annotating a target Image with an XPath Selector and a Textual Body
+
+```
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "63b2b167f86376f89fdbbf92",
+  "type": "Annotation",
+  "creator": "http://swe574-load-balancer-928809469.eu-central-1.elb.amazonaws.com/user/1",
+  "created": "2023-01-02T10:26:47.514204Z",
+  "modified": "2023-01-02T10:26:47.514223Z",
+  "generated": "2023-01-02T10:26:47.514228Z",
+  "body": {
+    "type": "TextualBody",
+    "value": "An image of various types of craft beers. A bright beer with a light consistency can be seen in the middle.",
+    "format": "text/html",
+    "language": "en"
+  },
+  "target": {
+    "source": "http://swe574-load-balancer-928809469.eu-central-1.elb.amazonaws.com/",
+    "type": "Image",
+    "selector": {
+      "type": "XPathSelector",
+      "value": "BODY/DIV[1]/DIV[1]/DIV[2]/DIV[2]/DIV[1]/IMG[1]"
+    }
+  }
+}
+
+```
+
 * However, it is usually necessary to specify the segment of interest of a resource as a selection of a selection, rather than as a selection of the complete resource. This is achieved by targeting the value through another selector under the 'refinedBy' attribute.
 
 * Refinement Model:
