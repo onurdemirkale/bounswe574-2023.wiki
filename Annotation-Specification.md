@@ -142,7 +142,7 @@ value | Property | The xpath to the selected segment. There must be exactly 1
 
 * EXAMPLE: Annotating a target Image with an XPath Selector and a Textual Body
 
-```
+```json
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "63b2b167f86376f89fdbbf92",
