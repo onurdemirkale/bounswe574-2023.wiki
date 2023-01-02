@@ -9,3 +9,4 @@ Welcome to the bounswe574-2023 wiki!
 | Mockups and Scnearios | [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/Mockups-and-Scenarios) |
 | Basic System Architecture | [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/System-Architecture) |
 | User Manual| [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/User-Manual) |
+| Annotation Server| [Link](https://github.com/HammadSiddiqui/annotation-server/releases/tag/v1.0.0) |
