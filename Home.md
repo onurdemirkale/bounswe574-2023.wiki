@@ -8,4 +8,3 @@ Welcome to the bounswe574-2023 wiki!
 | Requirements | [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/Requirements) |
 | Mockups and Scnearios | [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/Mockups-and-Scenarios) |
 | Basic System Architecture | [Link](https://github.com/onurdemirkale/bounswe574-2023/wiki/System-Architecture) |
-| Requirements | [Link]() |
