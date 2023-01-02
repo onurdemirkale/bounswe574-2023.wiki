@@ -130,9 +130,7 @@ Term | Type | Description
 -- | -- | --
 selector | Relationship | The relationship between a Specific Resource and a Selector. There may be 0 or more selector relationships associated with a Specific Resource. Multiple Selectors should select the same content, however some Selectors will not have the same precision as others. Consuming user agents must pick one of the described segments, if they are different.
 
-* Fragment selector is a well understood mechanism for selecting a Segment which uses the fragment part of an IRI defined by the representation's media type. This allows existing and future fragment specifications to be used with Specific Resources in a consistent way. 
-
-* A selector shall refer to the specification that defines it to define the fragment type.
+* A common method for selecting elements that supports the Document Object Model (DOM) such as HTML is to use an XPath selection. 
 
 * XPath Selector Model:
 
@@ -142,7 +140,24 @@ type | Relationship | The class of the Selector.XPath Selectors must have exac
 XPathSelector | Class | The type of the XPath Selector resource. XPath Selectors must have this class associated with them.
 value | Property | The xpath to the selected segment. There must be exactly 1 value associated with an XPath Selector.
 
+* However, it is usually necessary to specify the segment of interest of a resource as a selection of a selection, rather than as a selection of the complete resource. This is achieved by targeting the value through another selector under the 'refinedBy' attribute.
 
+* Refinement Model:
+
+Term | Type | Description
+-- | -- | --
+refinedBy | Relationship | The relationship between a broader selector and the more specific selector that should be applied to the results of the first. A Selector may be refinedBy 1 or more other Selectors. If more than 1 is given, then they are considered to be alternatives that will result in the same selection.
+
+* Text Position Selector is ideal for targeting a text element and selecting the highlighted part.
+
+* Text Position Selector Model:
+
+Term | Type | Description
+-- | -- | --
+type | Relationship | The class of the Selector.Text Position Selectors must have exactly 1 type and the value must be TextPositionSelector.
+TextPositionSelector | Class | The class for a Selector which describes a range of text based on its start and end positions. The TextPositionSelector must have this class associated with it.
+start | Property | The starting position of the segment of text. The first character in the full text is character position 0, and the character is included within the segment. Each TextPositionSelector must have exactly 1 start property, and the value must be a non-negative integer.
+end | Property | The end position of the segment of text. The character is not included within the segment. Each TextPositionSelector must have exactly 1 end property, and the value must be a non-negative integer.
 
 
 * EXAMPLE: The Annotation Model with an Embedded Textual Body and XPath Selector and Text Position Refinement
