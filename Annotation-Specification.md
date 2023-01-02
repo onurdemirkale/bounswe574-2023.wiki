@@ -134,118 +134,16 @@ selector | Relationship | The relationship between a Specific Resource and a Sel
 
 * A selector shall refer to the specification that defines it to define the fragment type.
 
-* Fragment Selector Model:
+* XPath Selector Model:
 
 Term | Type | Description
 -- | -- | --
-type | Relationship | The class of the Selector.FragmentSelectors must have exactly 1 type and the value must be FragmentSelector.
-FragmentSelector | Class | A resource which describes the Segment through the use of the fragment component of an IRI.
-value | Property | The contents of the fragment component of an IRI that describes the Segment.The FragmentSelector must have exactly 1 value property.
-conformsTo | Relationship | The relationship between the FragmentSelector and the specification that defines the syntax of the IRI fragment in the value property. The Fragment Selector should have exactly 1 conformsTo link to the specification that defines the syntax of the fragment and must not have more than 1.
+type | Relationship | The class of the Selector.XPath Selectors must have exactly 1 type and the value must be XPathSelector.
+XPathSelector | Class | The type of the XPath Selector resource. XPath Selectors must have this class associated with them.
+value | Property | The xpath to the selected segment. There must be exactly 1 value associated with an XPath Selector.
 
-* It is recommended to use FragmentSelector as a consistent method compatible with other means of describing SpecificResources, rather than using the IRI with a fragment directly. 
 
-* The following IRIs are some of the specifications that define the semantics of fragments:
 
-Name | Fragment Specification | Description
--- | -- | --
-HTML | http://tools.ietf.org/rfc/rfc3236 | [rfc3236] Example: namedSection
-PDF | http://tools.ietf.org/rfc/rfc3778 | [rfc3778] Example: page=10&viewrect=50,50,640,480
-Plain Text | http://tools.ietf.org/rfc/rfc5147 | [rfc5147] Example: char=0,10
-XML | http://tools.ietf.org/rfc/rfc3023 | [rfc3023] Example: xpointer(/a/b/c)
-RDF/XML | http://tools.ietf.org/rfc/rfc3870 | [rfc3870] Example: namedResource
-CSV | http://tools.ietf.org/rfc/rfc7111 | [rfc7111] Example: row=5-7
-Media | http://www.w3.org/TR/media-frags/ | [media-frags] Example: xywh=50,50,640,480
-SVG | http://www.w3.org/TR/SVG/ | [SVG11] Example: svgView(viewBox(50,50,640,480))
-EPUB3 | http://www.idpf.org/epub/linking/cfi/epub-cfi.html | [cfi] Example: epubcfi(/6/4[chap01ref]!/4[body01]/10[para05]/3:10)
-
-* EXAMPLE: The Annotation Model with fragment selector implemented
-
-```json
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/anno3",
-  "type": "Annotation",
-  "creator": "http://example.org/user1",
-  "created": "2015-01-28T12:00:00Z",
-  "modified": "2015-01-29T09:00:00Z",
-  "generated": "2015-02-04T12:00:00Z",
-  "body": {
-    "id": "http://example.org/video1",
-    "language": "en",
-    "type": "Video"
-  },
-  "target": {
-    "id": "http://example.org/website1",
-    "language": "en",
-    "type": "Text",
-    "selector": {
-      "type": "FragmentSelector",
-      "conformsTo": "http://www.w3.org/TR/media-frags/",
-      "value": "t=30,60"
-    }
-  }
-}
-```
-
-* EXAMPLE: The Annotation Model with an Embedded Textual Body and Fragment Selector
-
-```json
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/anno3",
-  "type": "Annotation",
-  "creator": "http://example.org/user1",
-  "created": "2015-01-28T12:00:00Z",
-  "modified": "2015-01-29T09:00:00Z",
-  "generated": "2015-02-04T12:00:00Z",
-  "body": {
-    "type" : "TextualBody",
-    "value" : "<p>Supreme executive derives from a mandate from the masses.</p>",
-    "format" : "text/html",
-    "language" : "en"
-  },
-  "target": {
-    "source": "http://example.org/website1",
-    "language": "en",
-    "type": "Text",
-    "selector": {
-      "type": "FragmentSelector",
-      "conformsTo": "http://www.w3.org/TR/media-frags/",
-      "value": "t=30,60"
-    }
-  }
-}
-```
-
-* EXAMPLE: The Annotation Model with an Embedded Textual Body and XPath Selector
-
-```json
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/anno3",
-  "type": "Annotation",
-  "creator": "http://example.org/user1",
-  "created": "2015-01-28T12:00:00Z",
-  "modified": "2015-01-29T09:00:00Z",
-  "generated": "2015-02-04T12:00:00Z",
-  "body": {
-    "type" : "TextualBody",
-    "value" : "<p>Supreme executive derives from a mandate from the masses.</p>",
-    "format" : "text/html",
-    "language" : "en"
-  },
-  "target": {
-    "source": "http://example.org/website1",
-    "language": "en",
-    "type": "Text",
-    "selector": {
-      "type": "XPathSelector",
-      "value": "/html/body/p[2]/table/tr[2]/td[3]/span"
-    }
-  }
-}
-```
 
 * EXAMPLE: The Annotation Model with an Embedded Textual Body and XPath Selector and Text Position Refinement
 
